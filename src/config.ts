@@ -182,7 +182,7 @@ export const siteConfig = {
     },
     {
       date: "Nov. 16, 2026",
-      html: `Defended my PhD thesis <a href="https://research.tudelft.nl/en/publications/safe-and-efficient-control-of-automated-vehicles-in-mixed-autonom/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline"><strong>Safe and Efficient Control of Automated Vehicles in Mixed-Autonomy Traffic: From Theory to Artificial Intelligence</strong></a> at <a href="https://www.tudelft.nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TU Delft</a>.`,
+      html: `Defended my PhD thesis <a href="https://research.tudelft.nl/en/publications/safe-and-efficient-control-of-automated-vehicles-in-mixed-autonom/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Safe and Efficient Control of Automated Vehicles in Mixed-Autonomy Traffic: From Theory to Artificial Intelligence</a> at <a href="https://www.tudelft.nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TU Delft</a>.`,
     },
     {
       date: "Jun. 17, 2026",
@@ -321,6 +321,22 @@ export const siteConfig = {
       link: "https://scholar.google.com/citations?hl=en&user=H9yGoHcAAAAJ&view_op=list_works&sortby=pubdate",
     },
     {
+      title: "Artificial Intelligence for Modeling and Simulation of Mixed Automated and Human Traffic",
+      authors: "Saeed Rahmani, et al.",
+      venue: "IEEE Open Journal of Intelligent Transportation Systems",
+      year: "2026",
+      type: "Journal",
+      link: "https://doi.org/10.1109/OJITS.2026.3758180",
+    },
+    {
+      title: "Learning to Drive in New Cities Without Human Demonstrations",
+      authors: "Saeed Rahmani, et al.",
+      venue: "NeurIPS 2026",
+      year: "2026",
+      type: "Conference",
+      link: "https://neurips.cc/virtual/2026/poster/152060",
+    },
+    {
       title:
         "Edge Case Detection in Automated Driving: Methods, Challenges and Future Directions",
       authors:
@@ -339,28 +355,12 @@ export const siteConfig = {
       link: "https://arxiv.org/abs/2603.17863",
     },
     {
-      title: "Artificial Intelligence for Modeling and Simulation of Mixed Automated and Human Traffic",
-      authors: "Saeed Rahmani, et al.",
-      venue: "IEEE Open Journal of Intelligent Transportation Systems",
-      year: "2026",
-      type: "Journal",
-      link: "https://doi.org/10.1109/OJITS.2026.3758180",
-    },
-    {
       title: "Beyond Conservative Automated Driving in Multi-Agent Scenarios via Coupled Model Predictive Control and Deep Reinforcement Learning",
       authors: "Saeed Rahmani, et al.",
       venue: "IEEE ITSC 2026",
       year: "2026",
       type: "Conference",
       link: "https://arxiv.org/abs/2604.13891",
-    },
-    {
-      title: "Learning to Drive in New Cities Without Human Demonstrations",
-      authors: "Saeed Rahmani, et al.",
-      venue: "NeurIPS 2026",
-      year: "2026",
-      type: "Conference",
-      link: "https://neurips.cc/virtual/2026/poster/152060",
     },
     {
       title: "Your Diffusion-Based Driving Planner Only Needs a Nudge",
