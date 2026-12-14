@@ -169,6 +169,22 @@ export const siteConfig = {
   ],
   news: [
     {
+      date: "Dec. 11, 2026",
+      html: `<strong>NOMAD</strong> was presented at <a href="https://neurips.cc/virtual/2026/poster/152060" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">NeurIPS 2026</a> in <strong>Paris</strong> (poster #P187).`,
+    },
+    {
+      date: "Nov. 27, 2026",
+      html: `Our survey <strong>Artificial Intelligence for Modeling and Simulation of Mixed Automated and Human Traffic</strong> is published open access in the <a href="https://doi.org/10.1109/OJITS.2026.3758180" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">IEEE Open Journal of Intelligent Transportation Systems</a>.`,
+    },
+    {
+      date: "Nov. 22, 2026",
+      html: `New preprint: <strong>PlanNudge</strong>, a lightweight RL nudge policy that corrects a frozen diffusion-based driving planner. Check out the <a href="https://zerlinwang.github.io/plannudge/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">project page</a> and the preprint on <a href="https://arxiv.org/abs/2611.29123" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">arXiv</a>.`,
+    },
+    {
+      date: "Nov. 16, 2026",
+      html: `Defended my PhD thesis <a href="https://research.tudelft.nl/en/publications/safe-and-efficient-control-of-automated-vehicles-in-mixed-autonom/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline"><strong>Safe and Efficient Control of Automated Vehicles in Mixed-Autonomy Traffic: From Theory to Artificial Intelligence</strong></a> at <a href="https://www.tudelft.nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TU Delft</a>.`,
+    },
+    {
       date: "Sep. 20, 2026",
       html: `Our paper <strong>NOMAD</strong> has been accepted to <a href="https://neurips.cc/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">NeurIPS 2026</a>! Check out the <a href="https://nomaddrive.github.io/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">project page</a> and the preprint on <a href="https://arxiv.org/abs/2602.15891" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">arXiv</a>.`,
     },
@@ -321,10 +337,10 @@ export const siteConfig = {
         "Edge Case Detection in Automated Driving: Methods, Challenges and Future Directions",
       authors:
         "Rahmani, S., Rieder, S., Gelder, E., Sonntag, M., Mallada, J. L., Kalisvaart, S., Hashemi, V., Calvert, S. C.",
-      venue: "IEEE Transactions on Intelligent Transportation Systems (under review)",
-      year: "2024",
+      venue: "IEEE Transactions on Intelligent Transportation Systems",
+      year: "2026",
       type: "Journal",
-      link: "https://scholar.google.com/citations?hl=en&user=H9yGoHcAAAAJ&view_op=list_works&sortby=pubdate",
+      link: "https://doi.org/10.1109/TITS.2026.3715674",
     },
     {
       title: "Procedural Generation of Algorithm Discovery Tasks in Machine Learning",
@@ -337,10 +353,10 @@ export const siteConfig = {
     {
       title: "Artificial Intelligence for Modeling and Simulation of Mixed Automated and Human Traffic",
       authors: "Saeed Rahmani, et al.",
-      venue: "IEEE Open Journal of Intelligent Transportation Systems (under review)",
+      venue: "IEEE Open Journal of Intelligent Transportation Systems",
       year: "2026",
       type: "Journal",
-      link: "https://arxiv.org/abs/2604.12857",
+      link: "https://doi.org/10.1109/OJITS.2026.3758180",
     },
     {
       title: "Beyond Conservative Automated Driving in Multi-Agent Scenarios via Coupled Model Predictive Control and Deep Reinforcement Learning",
@@ -356,7 +372,15 @@ export const siteConfig = {
       venue: "NeurIPS 2026",
       year: "2026",
       type: "Conference",
-      link: "https://arxiv.org/abs/2602.15891",
+      link: "https://neurips.cc/virtual/2026/poster/152060",
+    },
+    {
+      title: "Your Diffusion-Based Driving Planner Only Needs a Nudge",
+      authors: "Wang, Z., Ma, G., Rahmani, S., et al.",
+      venue: "arXiv preprint",
+      year: "2026",
+      type: "Conference",
+      link: "https://arxiv.org/abs/2611.29123",
     },
     {
       title: "A Framework for Human-Reason-Based Trajectory Evaluation in Automated Vehicles",
