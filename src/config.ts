@@ -185,10 +185,6 @@ export const siteConfig = {
       html: `Defended my PhD thesis <a href="https://research.tudelft.nl/en/publications/safe-and-efficient-control-of-automated-vehicles-in-mixed-autonom/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline"><strong>Safe and Efficient Control of Automated Vehicles in Mixed-Autonomy Traffic: From Theory to Artificial Intelligence</strong></a> at <a href="https://www.tudelft.nl/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">TU Delft</a>.`,
     },
     {
-      date: "Sep. 20, 2026",
-      html: `Our paper <strong>NOMAD</strong> has been accepted to <a href="https://neurips.cc/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">NeurIPS 2026</a>! Check out the <a href="https://nomaddrive.github.io/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">project page</a> and the preprint on <a href="https://arxiv.org/abs/2602.15891" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">arXiv</a>.`,
-    },
-    {
       date: "Jun. 17, 2026",
       html: `Our paper <strong>DiscoGen</strong> has been accepted to <a href="https://icml.cc/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">ICML 2026</a> in <strong>Seoul, South Korea</strong>! Read the preprint on <a href="https://arxiv.org/abs/2603.17863" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">arXiv</a>.`,
     },
@@ -199,14 +195,6 @@ export const siteConfig = {
     {
       date: "Apr. 1, 2026",
       html: `Gave a talk at <a href="https://Waymo.com/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Waymo UK</a> about <a href="https://nomaddrive.github.io/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">NOMAD</a>.`,
-    },
-    {
-      date: "Mar. 18, 2026",
-      html: `New preprint: <strong>DiscoGen</strong>, a procedural generator of algorithm discovery tasks for machine learning. <a href="https://arxiv.org/abs/2603.17863" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">arXiv</a>.`,
-    },
-    {
-      date: "Mar. 15, 2026",
-      html: `Made the code of <strong>NOMAD</strong> public. Check it out on <a href="https://github.com/nomaddrive/nomad" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub</a>.`,
     },
     {
       date: "Mar. 10, 2026",
